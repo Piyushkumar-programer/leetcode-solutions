@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
 ## Binary Search
 |  |
 | ------- |
@@ -101,4 +102,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
