@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
+| [0238-product-of-array-except-self](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 ## Binary Search
 |  |
 | ------- |
@@ -123,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0204-count-primes) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
