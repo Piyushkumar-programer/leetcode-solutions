@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0443-string-compression) |
 ## Sorting
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/Piyushkumar-programer/leetcode-solutions/tree/master/0443-string-compression) |
 ## Bit Manipulation
 |  |
 | ------- |
